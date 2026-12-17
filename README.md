@@ -1,2 +1,2 @@
 # Quiz-UTSNAILA
-file zip dan file apk klinik
+file word dan file apk klinik
